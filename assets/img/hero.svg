@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="title desc">
+  <title id="title">Ilustração jurídica moderna</title>
+  <desc id="desc">Composição vetorial com balança da justiça, colunas e elementos abstratos em estilo flat com gradientes.</desc>
+
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#eff6ff"/>
+      <stop offset="100%" stop-color="#dbeafe"/>
+    </linearGradient>
+    <linearGradient id="blueGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <linearGradient id="tealGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background panel -->
+  <rect x="40" y="40" rx="24" ry="24" width="720" height="420" fill="url(#bgGrad)"/>
+
+  <!-- Abstract circles -->
+  <circle cx="140" cy="120" r="28" fill="url(#tealGrad)" opacity="0.25"/>
+  <circle cx="690" cy="120" r="20" fill="url(#blueGrad)" opacity="0.25"/>
+  <circle cx="110" cy="370" r="18" fill="url(#goldGrad)" opacity="0.25"/>
+  <circle cx="700" cy="380" r="26" fill="url(#tealGrad)" opacity="0.25"/>
+
+  <!-- Courthouse stylized -->
+  <g transform="translate(120,190)">
+    <rect x="0" y="120" width="560" height="12" fill="#cbd5e1"/>
+    <rect x="-10" y="132" width="580" height="10" fill="#94a3b8"/>
+
+    <g fill="#e5e7eb" stroke="#94a3b8" stroke-width="2">
+      <rect x="40" y="40" width="24" height="92" rx="6"/>
+      <rect x="160" y="40" width="24" height="92" rx="6"/>
+      <rect x="280" y="40" width="24" height="92" rx="6"/>
+      <rect x="400" y="40" width="24" height="92" rx="6"/>
+      <rect x="520" y="40" width="24" height="92" rx="6"/>
+    </g>
+
+    <path d="M 0 36 L 280 0 L 560 36" fill="#e2e8f0" stroke="#94a3b8" stroke-width="2"/>
+  </g>
+
+  <!-- Scales of justice -->
+  <g transform="translate(320,140)">
+    <!-- pole -->
+    <rect x="-8" y="40" width="16" height="170" rx="8" fill="url(#blueGrad)"/>
+    <rect x="-40" y="200" width="80" height="20" rx="10" fill="#1e293b" opacity="0.15"/>
+
+    <g class="sway">
+      <!-- arm -->
+      <rect x="-130" y="60" width="260" height="12" rx="6" fill="url(#goldGrad)"/>
+      <circle cx="0" cy="66" r="10" fill="#f59e0b"/>
+
+      <!-- left chain -->
+      <rect x="-110" y="72" width="4" height="52" fill="#6b7280"/>
+      <rect x="-70" y="72" width="4" height="52" fill="#6b7280"/>
+      <!-- right chain -->
+      <rect x="66" y="72" width="4" height="52" fill="#6b7280"/>
+      <rect x="106" y="72" width="4" height="52" fill="#6b7280"/>
+
+      <!-- pans -->
+      <ellipse cx="-90" cy="130" rx="50" ry="12" fill="url(#tealGrad)"/>
+      <ellipse cx="90" cy="130" rx="50" ry="12" fill="url(#tealGrad)"/>
+    </g>
+  </g>
+
+  <!-- Document card -->
+  <g transform="translate(520,280)">
+    <rect x="0" y="0" width="140" height="100" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+    <rect x="18" y="18" width="104" height="10" rx="5" fill="#3b82f6" opacity="0.8"/>
+    <rect x="18" y="40" width="104" height="8" rx="4" fill="#93c5fd"/>
+    <rect x="18" y="56" width="84" height="8" rx="4" fill="#93c5fd"/>
+    <circle cx="112" cy="82" r="12" fill="#10b981"/>
+    <path d="M106 82 l6 6 l12 -12" stroke="#ffffff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Shield badge -->
+  <g transform="translate(150,280)">
+    <circle cx="42" cy="42" r="42" fill="url(#blueGrad)" opacity="0.2"/>
+    <path d="M20 24 L42 16 L64 24 L64 42 C64 58 53 70 42 74 C31 70 20 58 20 42 Z" fill="url(#blueGrad)"/>
+    <path d="M32 42 l8 8 l16 -16" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Subtle shadow -->
+  <ellipse cx="400" cy="460" rx="260" ry="18" fill="#1e293b" opacity="0.08"/>
+  
+  <style>
+    /* Microanimação sutil na balança do hero */
+    .sway {
+      transform-origin: 320px 206px; /* pivô da rotação (centro do pino) */
+      animation: sway 6s ease-in-out infinite;
+    }
+    @keyframes sway {
+      0%, 100% { transform: rotate(0deg); }
+      50% { transform: rotate(1deg); }
+    }
+    /* Respeitar preferências do usuário: reduzir movimento */
+    @media (prefers-reduced-motion: reduce) {
+      .sway { animation: none !important; }
+    }
+  </style>
+</svg>
